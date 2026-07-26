@@ -1,0 +1,22 @@
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Local environment and credentials
+.env
+.env.*
+*.key
+*.pem
+
+# Private materials and unpublished evaluation evidence
+private/
+samples/private/
+evaluation/raw/
+evaluation/evidence/
+
+# Local logs
+*.log
+
+# Local validation artifacts
+.install-test-home/
