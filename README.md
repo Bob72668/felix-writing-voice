@@ -92,3 +92,9 @@ evaluation/                    精简内部评测摘要
 ## 许可证
 
 本项目采用 [MIT License](LICENSE)。
+
+## Feedback
+
+遇到问题或有改进建议，欢迎提交 Issue。
+
+[Feedback & Ideas](https://github.com/Bob72668/felix-writing-voice/issues)
