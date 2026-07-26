@@ -1,8 +1,16 @@
-# Felix 原声
+<p align="center">
+  <img src="./logo.png" width="240">
+</p>
 
-> 写得像你，不只是写得像人。
+<p align="center">
+  Write like yourself, not like AI.
+  <br>
+  写得像你，不只是写得像人。
+</p>
 
-**Felix Writing Voice · v0.1.0-beta.1**
+# felix-writing-voice
+
+**Felix 原声 · v0.1.0-beta.1**
 
 Felix 原声是一个用于中文表达自然化、编辑诊断和按需文风校准的 Codex Skill。它优先保留事实、观点、确定程度、体裁和交付约束；有作者样本时才尝试贴近个人表达习惯。
 
