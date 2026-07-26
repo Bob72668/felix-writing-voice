@@ -52,6 +52,28 @@ cp -R ./skill/. "$HOME/.agents/skills/felix-writing-voice/"
 - [诊断并改写](examples/02-diagnose-and-rewrite.md)
 - [原声改写](examples/03-voice-rewrite.md)
 
+## Demo 展示
+
+### 1. 快速自然化
+
+去除模板化表达，让句子更自然。
+
+![快速自然化 Demo](docs/demo-naturalization.png)
+
+
+### 2. 诊断并改写
+
+先分析文本问题，再输出修改后的版本。
+
+![诊断并改写 Demo](docs/demo-diagnose-and-rewrite.png)
+
+
+### 3. 原声改写
+
+学习作者表达习惯，按照个人风格重新表达。
+
+![原声改写 Demo](docs/demo-voice-rewrite.png)
+
 ## 包结构
 
 ```text
